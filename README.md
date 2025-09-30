@@ -1,6 +1,6 @@
 # 🏫 Sunnydale School - Website
 
-Exercício do capítulo 4, curso dde HTML NetAcad. 
+Exercício do capítulo 4, curso de HTML NetAcad. 
 Uma página web moderna e interativa para a Sunnydale School, desenvolvida com foco em design responsivo, experiência do usuário e acessibilidade.
 
 ## 🌟 Características
